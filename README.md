@@ -1,6 +1,4 @@
-# Project 6 — Starter Package (D2L)
 
-Download this folder and work locally. Submit **only** `solution.py` on D2L.
 
 ## Folder contents
 
